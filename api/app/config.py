@@ -10,6 +10,7 @@ class Settings(BaseSettings):
 
     environment: str = "local"
     version: str = "dev"
+    database_url: str = "postgresql+psycopg://shepherd:shepherd@localhost:5432/shepherd"
 
 
 @lru_cache
